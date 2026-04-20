@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carmen Provetta | Esperta in Finanza Agevolata - Incentivi Impresa</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-blue: #0b1d44;
+            --electric-blue: #007bff;
+            --cyan-accent: #00d4ff;
+            --bg-light: #f4f7fa;
+            --text-dark: #2c3e50;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { color: var(--text-dark); background-color: #fff; scroll-behavior: smooth; }
+
+        /* --- NAVBAR --- */
+        nav {
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .logo { font-weight: 700; font-size: 1.4rem; color: var(--primary-blue); text-transform: uppercase; text-decoration: none; }
+        .logo span { color: var(--electric-blue); }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            padding: 80px 8%;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            gap: 40px;
+            background: linear-gradient(to right, #fff 60%, var(--bg-light) 100%);
+        }
+        .hero-content h1 { font-size: 3rem; color: var(--primary-blue); line-height: 1.1; margin-bottom: 20px; }
+        .hero-content h1 span { color: var(--electric-blue); }
+        .hero-content p { font-size: 1.1rem; color: #555; margin-bottom: 30px; max-width: 600px; }
+
+        /* --- BOTTONE STILE INCENTIVI IMPRESA --- */
+        .btn-book {
+            background: #000;
+            color: #fff;
+            padding: 18px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+        .btn-book:hover { transform: translateY(-3px); background: var(--electric-blue); }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 20px;
+            border-bottom: 10px solid var(--cyan-accent);
+            box-shadow: 20px 20px 40px rgba(0,0,0,0.05);
+        }
+
+        /* --- STATS BAR --- */
+        .stats {
+            background: var(--primary-blue);
+            padding: 50px 8%;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            color: #fff;
+            text-align: center;
+        }
+        .stat-card h2 { font-size: 3.5rem; color: var(--cyan-accent); margin-bottom: 5px; }
+        .stat-card p { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; opacity: 0.8; }
+
+        /* --- FEATURES --- */
+        .features { padding: 80px 8%; background: #fff; }
+        .grid-features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .f-card {
+            padding: 40px;
+            background: var(--bg-light);
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+        .f-card:hover { background: #fff; box-shadow: 0 20px 40px rgba(0,0,0,0.05); transform: translateY(-10px); }
+
+        footer { padding: 40px 8%; background: var(--primary-blue); color: #fff; text-align: center; font-size: 0.8rem; }
+
+        @media (max-width: 968px) {
+            .hero { grid-template-columns: 1fr; text-align: center; }
+            .grid-features, .stats { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">Incentivi<span>Impresa</span></a>
+        <div style="font-size: 0.9rem; font-weight: 600; color: var(--primary-blue);">Consulente: Carmen Provetta</div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content" data-aos="fade-right">
+            <h1>Ottieni il massimo dai <span>Bandi 2026</span> con Carmen Provetta.</h1>
+            <p>Specialista in finanza agevolata. Carmen ti guida nella selezione delle migliori opportunità per ridurre il costo dei tuoi investimenti aziendali.</p>
+            <a href="https://www.incentivimpresa.it/?fluent-booking=calendar&host=carmen&_gl=1*7jee3q*_up*MQ..*_ga*MTIyMjA5OTkwMi4xNzc2NDEyNjYw*_ga_E3623LGTQQ*czE3NzY0MTI2NTkkbzEkZzEkdDE3NzY0MTI4MTkkajYwJGwwJGgw" class="btn-book">PRENOTA CONSULENZA</a>
+        </div>
+        <div class="hero-image" data-aos="zoom-in">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600" alt="Carmen Provetta">
+        </div>
+    </header>
+
+    <section class="stats">
+        <div class="stat-card">
+            <h2 class="counter" data-target="500">0</h2>
+            <p>Imprese Affiancate</p>
+        </div>
+        <div class="stat-card">
+            <h2 class="counter" data-target="95">0</h2>
+            <p>% Success Rate</p>
+        </div>
+        <div class="stat-card">
+            <h2 class="counter" data-target="10">0</h2>
+            <p>Anni di Esperienza</p>
+        </div>
+    </section>
+
+    <section class="features">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <h2 style="font-size: 2.2rem; color: var(--primary-blue);">Perché scegliere la mia consulenza?</h2>
+        </div>
+        <div class="grid-features">
+            <div class="f-card">
+                <span style="font-size: 2rem;">🎯</span>
+                <h3 style="margin: 15px 0;">Strategia Mirata</h3>
+                <p>Analisi tecnica per individuare il bando perfetto per la tua categoria merceologica.</p>
+            </div>
+            <div class="f-card">
+                <span style="font-size: 2rem;">📑</span>
+                <h3 style="margin: 15px 0;">Zero Burocrazia</h3>
+                <p>Gestione integrale della pratica: dal caricamento della domanda alla rendicontazione finale.</p>
+            </div>
+            <div class="f-card">
+                <span style="font-size: 2rem;">🚀</span>
+                <h3 style="margin: 15px 0;">Risultati Concreti</h3>
+                <p>Approccio orientato all'ottenimento del contributo nel minor tempo possibile.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="prenota" style="padding: 100px 8%; text-align: center; background: var(--bg-light);">
+        <h2 style="margin-bottom: 10px;">Scegli la tua data</h2>
+        <p style="margin-bottom: 40px; opacity: 0.7;">Pianifica la tua chiamata strategica con Carmen Provetta.</p>
+        <div style="max-width: 400px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+            <p style="font-weight: bold; font-size: 1.1rem; margin-bottom: 20px;">Consulenza Strategica (60 min)</p>
+            <a href="https://www.incentivimpresa.it/?fluent-booking=calendar&host=carmen&_gl=1*7jee3q*_up*MQ..*_ga*MTIyMjA5OTkwMi4xNzc2NDEyNjYw*_ga_E3623LGTQQ*czE3NzY0MTI2NTkkbzEkZzEkdDE3NzY0MTI4MTkkajYwJGwwJGgw" class="btn-book" style="width: 100%;">PRENOTA ORA</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Incentivi Impresa | Carmen Provetta Specialista Finanza Agevolata</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+
+        const counters = document.querySelectorAll('.counter');
+        const startCounters = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / 50;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 20);
+                    } else {
+                        counter.innerText = target + (target === 500 || target === 20 ? '+' : '');
+                    }
+                };
+                updateCount();
+            });
+        };
+
+        let started = false;
+        window.onscroll = function() {
+            if (window.scrollY > 300 && !started) {
+                startCounters();
+                started = true;
+            }
+        };
+    </script>
+</body>
+</html>
